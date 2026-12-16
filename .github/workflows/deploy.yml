@@ -32,6 +32,8 @@ jobs:
       - name: Install Dependencies
         run: |
           rm -f package-lock.json
+          npm pkg delete dependencies.lightningcss-win32-x64-msvc
+          npm pkg delete devDependencies.lightningcss-win32-x64-msvc
           npm install
 
       - name: Build Angular Application

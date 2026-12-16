@@ -1,0 +1,37 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import 'tailwindcss';
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+:root {
+  --brand-navy: #1d2542;
+  --brand-navy-2: #2b3152;
+  --brand-maroon: #5a1e1e;
+  --brand-gold: #d4a63a;
+  --brand-gold-strong: #b88622;
+  --brand-cream: #fffaf4;
+  --brand-cream-2: #f6f1ea;
+  --brand-ink: #1b1b1d;
+  --brand-muted: #555d67;
+  --brand-white: #ffffff;
+  --brand-border: rgba(29, 37, 66, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--brand-cream);
+  color: var(--brand-ink);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+a, button, input, textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+}

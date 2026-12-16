@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Corporate Catering & Hospitality Solutions",
+    "subtitle": "Premium cafeteria management and catering for IT companies.",
+    "image": "assets/images/hero/hero-banner.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Healthy & Hygienic Food",
+    "subtitle": "Freshly prepared meals with quality ingredients.",
+    "image": "assets/images/buffet/buffet-counter.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Corporate Events & Live Counters",
+    "subtitle": "Complete catering solutions for meetings and events.",
+    "image": "assets/images/buffet/live-counter.jpg"
+  }
+]

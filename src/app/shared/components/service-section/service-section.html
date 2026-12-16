@@ -1,0 +1,33 @@
+<section class="services-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="eyebrow">Our services</span>
+            <h2 class="section-title">Flexible solutions for every workplace</h2>
+            <p class="section-text">
+                We provide complete corporate catering and hospitality
+                solutions for software companies and business organizations.
+            </p>
+        </div>
+
+        <div class="services-grid">
+            @for (service of services; track service.id) {
+                <div class="service-card">
+                    <img class="service-image" [src]="service.image" [alt]="service.title">
+
+                    <div class="service-content">
+                        <h3>
+                            <span class="icon">{{ service.icon }}</span>
+                            {{ service.title }}
+                        </h3>
+
+                        <p>
+                            {{ service.description }}
+                        </p>
+
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

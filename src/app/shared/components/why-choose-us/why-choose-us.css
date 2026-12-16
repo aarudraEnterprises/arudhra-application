@@ -1,0 +1,77 @@
+.why-section {
+    padding: 90px 0 110px;
+    background: var(--brand-cream-2);
+}
+
+.container {
+    width: min(1200px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brand-gold-strong);
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.section-title {
+    margin: 0 0 12px;
+    font-size: clamp(2.1rem, 3vw, 3rem);
+    color: var(--brand-maroon);
+}
+
+.section-text {
+    margin: 0 auto;
+    max-width: 700px;
+    color: var(--brand-muted);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 28px;
+}
+
+.card {
+    background: var(--brand-white);
+    padding: 32px 24px;
+    text-align: center;
+    border-radius: 22px;
+    border: 1px solid var(--brand-border);
+    box-shadow: 0 18px 40px rgba(29, 37, 66, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 24px 45px rgba(29, 37, 66, 0.12);
+}
+
+.icon {
+    font-size: 2.8rem;
+    color: var(--brand-gold-strong);
+}
+
+.card h3 {
+    margin: 18px 0 12px;
+    font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+    color: var(--brand-gold-strong);
+}
+
+.card p {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--brand-ink);
+    line-height: 1.7;
+}

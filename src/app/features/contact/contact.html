@@ -1,0 +1,48 @@
+<section class="contact-page">
+  <div class="contact-wrap">
+    <div class="contact-copy">
+      <span class="eyebrow">Contact us</span>
+      <h1>Let’s plan your next catering or corporate hospitality requirement.</h1>
+      <p>
+        Whether you need a daily cafeteria setup or a premium event food experience, our team can help you design a tailored service plan.
+      </p>
+
+      <div class="contact-list">
+        @for (item of contactInfo; track item.label) {
+          <div class="contact-item">
+            <strong>{{ item.label }}</strong>
+            <span>{{ item.value }}</span>
+          </div>
+        }
+      </div>
+    </div>
+
+    <form class="contact-form" (submit)="onSubmit($event)">
+      <div class="field-group">
+        <label for="name">Name</label>
+        <input id="name" type="text" [(ngModel)]="form.name" name="name" placeholder="Your name" required />
+      </div>
+
+      <div class="field-group">
+        <label for="email">Email</label>
+        <input id="email" type="email" [(ngModel)]="form.email" name="email" placeholder="Your email" required />
+      </div>
+
+      <div class="field-group">
+        <label for="company">Company</label>
+        <input id="company" type="text" [(ngModel)]="form.company" name="company" placeholder="Your company" />
+      </div>
+
+      <div class="field-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" [(ngModel)]="form.message" name="message" placeholder="Tell us about your requirement" required></textarea>
+      </div>
+
+      <button type="submit">Send Inquiry</button>
+
+      @if (submitted) {
+        <p class="success-message">Thank you! Your quote request has been received.</p>
+      }
+    </form>
+  </div>
+</section>

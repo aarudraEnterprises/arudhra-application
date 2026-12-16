@@ -1,0 +1,26 @@
+<section class="services-page">
+  <div class="page-header">
+    <span class="eyebrow">Our services</span>
+    <h1>Complete catering solutions for every workday and event.</h1>
+    <p>
+      We deliver quality food service for offices, cafeterias, hospitality setups, and corporate gatherings with consistent care.
+    </p>
+  </div>
+
+  <div class="services-grid">
+    @for (service of serviceItems; track service.title) {
+      <article class="service-card">
+        <div class="image-box">
+          <img [src]="service.image" [alt]="service.title" />
+        </div>
+
+        <div class="content">
+          <div class="service-icon">{{ service.icon }}</div>
+          <h3>{{ service.title }}</h3>
+          <p>{{ service.description }}</p>
+          <a routerLink="/contact" class="quote-link">Get Quote</a>
+        </div>
+      </article>
+    }
+  </div>
+</section>

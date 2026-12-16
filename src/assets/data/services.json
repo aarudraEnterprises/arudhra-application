@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Corporate Lunch",
+    "description": "Healthy and hygienic lunch services.",
+    "image": "assets/images/services/corporate-lunch.jpg",
+    "icon": "🍱"
+  },
+  {
+    "id": 2,
+    "title": "Juice Counter",
+    "description": "Fresh juices and mocktails.",
+    "image": "assets/images/services/juice-counter.jpg",
+    "icon": "🥤"
+  },
+  {
+    "id": 3,
+    "title": "Tea & Coffee",
+    "description": "Premium tea and coffee services.",
+    "image": "assets/images/services/tea-coffee.jpg",
+    "icon": "☕"
+  },
+  {
+    "id": 4,
+    "title": "Snacks Counter",
+    "description": "Fresh evening snacks.",
+    "image": "assets/images/services/snacks-counter.jpg",
+    "icon": "🍟"
+  }
+]

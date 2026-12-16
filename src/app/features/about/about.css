@@ -1,0 +1,140 @@
+.about-page {
+  padding: 120px 20px 80px;
+  background: var(--brand-cream);
+  color: var(--brand-ink);
+}
+
+.about-hero,
+.story-section {
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brand-gold);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.about-copy h1,
+.story-copy h2 {
+  margin: 0 0 18px;
+  color: var(--brand-maroon);
+  line-height: 1.15;
+}
+
+.about-copy h1 {
+  font-size: clamp(2.4rem, 5vw, 4.1rem);
+}
+
+.about-copy p,
+.story-copy p,
+.mission-card p,
+.stat-box span {
+  color: var(--brand-muted);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.about-image-wrap img,
+.story-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(29, 37, 66, 0.12);
+}
+
+.mission-grid {
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mission-card {
+  background: var(--brand-white);
+  border-radius: 18px;
+  padding: 28px 22px;
+  box-shadow: 0 10px 22px rgba(29, 37, 66, 0.06);
+}
+
+.mission-card h3 {
+  color: var(--brand-maroon);
+  margin-bottom: 12px;
+  font-size: 1.45rem;
+}
+
+.story-copy ul {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  gap: 14px;
+}
+
+.story-copy li {
+  position: relative;
+  padding-left: 30px;
+  color: var(--brand-ink);
+  font-size: 1.02rem;
+}
+
+.story-copy li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--brand-gold);
+  font-weight: 700;
+}
+
+.stats-row {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stat-box {
+  background: var(--brand-maroon);
+  color: var(--brand-white);
+  padding: 28px 20px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.stat-box strong {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: var(--brand-gold);
+}
+
+@media (max-width: 768px) {
+  .about-hero,
+  .story-section,
+  .mission-grid,
+  .stats-row {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page {
+    padding-top: 110px;
+  }
+
+  .about-image-wrap img,
+  .story-image img {
+    height: 300px;
+  }
+}

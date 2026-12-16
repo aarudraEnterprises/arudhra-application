@@ -1,0 +1,44 @@
+:host {
+    display: block;
+    background: var(--brand-cream);
+}
+
+:host > * {
+    display: block;
+}
+
+:host ::ng-deep .container {
+    width: min(1200px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+:host ::ng-deep .eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 0.82rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brand-gold-strong);
+    font-weight: 700;
+}
+
+:host ::ng-deep .section-title {
+    margin: 0;
+    font-size: clamp(2.1rem, 4vw, 3.1rem);
+    line-height: 1.2;
+    color: var(--brand-maroon);
+}
+
+:host ::ng-deep .section-text {
+    margin: 0;
+    color: var(--brand-muted);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+:host ::ng-deep .feature-card,
+:host ::ng-deep .service-card,
+:host ::ng-deep .info-card {
+    border: 1px solid var(--brand-border);
+    box-shadow: 0 18px 40px rgba(29, 37, 66, 0.06);
+}

@@ -1,0 +1,22 @@
+<section class="why-section">
+    <div class="container">
+        <div class="heading">
+            <span class="eyebrow">Why choose us</span>
+            <h2 class="section-title">Why Choose Arudhra Enterprises</h2>
+            <p class="section-text">
+                Trusted corporate catering partner providing fresh,
+                hygienic and quality food services.
+            </p>
+        </div>
+
+        <div class="grid">
+            @for(item of statistics; track item.id){
+                <div class="card">
+                    <div class="icon">{{item.icon}}</div>
+                    <h3>{{item.value}}{{item.suffix}}</h3>
+                    <p>{{item.title}}</p>
+                </div>
+            }
+        </div>
+    </div>
+</section>

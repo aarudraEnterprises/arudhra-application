@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "icon": "fa-building",
+    "title": "Corporate Clients",
+    "value": 50,
+    "suffix": "+"
+  },
+  {
+    "id": 2,
+    "icon": "fa-utensils",
+    "title": "Meals Served",
+    "value": 100000,
+    "suffix": "+"
+  },
+  {
+    "id": 3,
+    "icon": "fa-award",
+    "title": "Years Experience",
+    "value": 10,
+    "suffix": "+"
+  },
+  {
+    "id": 4,
+    "icon": "fa-star",
+    "title": "Customer Satisfaction",
+    "value": 99,
+    "suffix": "%"
+  }
+]

@@ -1,0 +1,128 @@
+.contact-page {
+  padding: 120px 20px 80px;
+  background: linear-gradient(180deg, var(--brand-cream) 0%, var(--brand-white) 100%);
+}
+
+.contact-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-copy h1 {
+  color: var(--brand-maroon);
+  font-size: clamp(2.4rem, 4vw, 3.8rem);
+  line-height: 1.15;
+  margin: 0 0 16px;
+}
+
+.contact-copy p {
+  color: var(--brand-muted);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-gold);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.contact-list {
+  margin-top: 28px;
+  display: grid;
+  gap: 16px;
+}
+
+.contact-item {
+  background: var(--brand-white);
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 10px 24px rgba(29, 37, 66, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-item strong {
+  color: var(--brand-maroon);
+  font-size: 0.83rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.contact-item span {
+  color: var(--brand-ink);
+}
+
+.contact-form {
+  background: var(--brand-navy);
+  color: var(--brand-white);
+  border-radius: 24px;
+  padding: 28px 24px;
+  box-shadow: 0 18px 34px rgba(29, 37, 66, 0.18);
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.field-group label {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f9d77a;
+}
+
+.field-group input,
+.field-group textarea {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--brand-white);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.field-group input::placeholder,
+.field-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.contact-form button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  background: var(--brand-gold);
+  color: var(--brand-white);
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+}
+
+.success-message {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(54, 185, 108, 0.12);
+  color: #d8ffe7;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .contact-wrap {
+    grid-template-columns: 1fr;
+  }
+}

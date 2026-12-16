@@ -1,0 +1,15 @@
+<section class="gallery-page">
+  <div class="page-header">
+    <span class="eyebrow">Gallery</span>
+    <h1>Moments from our food and hospitality experiences.</h1>
+  </div>
+
+  <div class="gallery-grid">
+    @for (item of galleryItems; track item.title) {
+      <figure class="gallery-item">
+        <img [src]="item.image" [alt]="item.title" />
+        <figcaption>{{ item.title }}</figcaption>
+      </figure>
+    }
+  </div>
+</section>

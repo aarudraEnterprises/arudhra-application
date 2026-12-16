@@ -1,0 +1,64 @@
+<section class="about-page">
+  <div class="about-hero">
+    <div class="about-copy">
+      <span class="eyebrow">About us</span>
+      <h1>Trusted hospitality and catering partner for modern workplaces.</h1>
+      <p>
+        Arudhra Enterprises delivers dependable catering, cafeteria operations, and hospitality services that help businesses
+        keep teams energized, productive, and satisfied every day.
+      </p>
+    </div>
+
+    <div class="about-image-wrap">
+      <img src="/assets/images/cafeteria/office-cafeteria.jpg" alt="Office cafeteria service" />
+    </div>
+  </div>
+
+  <div class="mission-grid">
+    <div class="mission-card">
+      <h3>Our mission</h3>
+      <p>
+        To provide hygienic, affordable, and world-class food service solutions that bring comfort and consistency to corporate spaces.
+      </p>
+    </div>
+
+    <div class="mission-card">
+      <h3>Our approach</h3>
+      <p>
+        We combine mindful planning, quality ingredients, and professional hospitality to serve offices, campuses, and events with care.
+      </p>
+    </div>
+
+    <div class="mission-card">
+      <h3>Our promise</h3>
+      <p>
+        Fresh recipes, punctual service, and long-term partnerships designed to match the needs of each client and every occasion.
+      </p>
+    </div>
+  </div>
+
+  <div class="story-section">
+    <div class="story-image">
+      <img src="/assets/images/buffet/buffet-display.jpg" alt="Buffet service" />
+    </div>
+
+    <div class="story-copy">
+      <span class="eyebrow">Why businesses choose us</span>
+      <h2>Food service designed around productivity and experience.</h2>
+      <ul>
+        @for (item of highlights; track item) {
+          <li>{{ item }}</li>
+        }
+      </ul>
+    </div>
+  </div>
+
+  <div class="stats-row">
+    @for (stat of stats; track stat.label) {
+      <div class="stat-box">
+        <strong>{{ stat.value }}</strong>
+        <span>{{ stat.label }}</span>
+      </div>
+    }
+  </div>
+</section>

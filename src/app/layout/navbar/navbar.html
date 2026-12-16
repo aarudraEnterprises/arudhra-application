@@ -1,29 +1,25 @@
 <header>
-
   <nav>
-
     <a routerLink="/" class="logo">
-
-      <img src="/assets/images/logo/logo.png" alt="Logo">
-
+      <img src="/assets/images/logo/logo.png" alt="Aarudhra Enterprises Logo">
     </a>
 
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
     <ul>
-
-      <li><a routerLink="/" routerLinkActive="active">Home</a></li>
-
+      <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a></li>
       <li><a routerLink="/about" routerLinkActive="active">About</a></li>
-
       <li><a routerLink="/services" routerLinkActive="active">Services</a></li>
-
       <li><a routerLink="/gallery" routerLinkActive="active">Gallery</a></li>
-
       <li><a routerLink="/contact" routerLinkActive="active">Contact</a></li>
-
+      <li class="mobile-quote"><a routerLink="/contact">Get Quote</a></li>
     </ul>
 
     <a routerLink="/contact" class="quote-button">Get Quote</a>
-
   </nav>
-
 </header>

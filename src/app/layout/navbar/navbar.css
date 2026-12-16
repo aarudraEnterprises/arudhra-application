@@ -1,31 +1,33 @@
 header {
-    position: fixed;
+    position: sticky;
     top: 0;
     width: 100%;
-    background: rgba(255, 255, 255, 0.96);
+    background: rgba(255, 255, 255, 0.98);
     box-shadow: 0 2px 8px rgba(29, 37, 66, 0.08);
     z-index: 1000;
 }
 
 nav {
     max-width: 1200px;
-    min-height: 80px;
+    height: 80px;
     margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 20px;
     gap: 20px;
+    position: relative;
 }
 
 .logo {
     display: inline-flex;
     align-items: center;
+    flex-shrink: 0;
 }
 
 .logo img {
-    width: 140px;
-    height: auto;
+    width: 150px;
+    height: 64px;
     object-fit: contain;
     display: block;
 }
@@ -36,6 +38,7 @@ ul {
     gap: 30px;
     margin: 0;
     padding: 0;
+    align-items: center;
 }
 
 a {
@@ -44,8 +47,12 @@ a {
     font-weight: 600;
 }
 
+a:hover {
+    color: var(--brand-gold-strong);
+}
+
 .active {
-    color: var(--brand-gold);
+    color: var(--brand-gold-strong);
 }
 
 .quote-button {
@@ -61,26 +68,92 @@ a {
     text-decoration: none;
     font-weight: 700;
     transition: opacity 0.2s ease;
+    white-space: nowrap;
 }
 
 .quote-button:hover {
     opacity: 0.92;
+    color: var(--brand-white);
 }
 
-@media (max-width: 768px) {
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        padding: 15px 20px;
-    }
+.menu-toggle,
+.hamburger,
+.mobile-quote {
+    display: none;
+}
 
-    ul {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
+@media (max-width: 860px) {
+    nav {
+        height: 72px;
+        padding: 0 16px;
+        flex-wrap: nowrap;
+        justify-content: space-between;
     }
 
     .logo img {
-        width: 110px;
+        width: 125px;
+        height: 56px;
+    }
+
+    .quote-button {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        cursor: pointer;
+        padding: 10px;
+    }
+
+    .hamburger span {
+        width: 26px;
+        height: 3px;
+        background: var(--brand-maroon);
+        border-radius: 3px;
+        display: block;
+    }
+
+    ul {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 20px 18px;
+        box-shadow: 0 14px 24px rgba(29, 37, 66, 0.14);
+    }
+
+    .menu-toggle:checked ~ ul {
+        display: flex;
+    }
+
+    ul li {
+        border-bottom: 1px solid var(--brand-border);
+    }
+
+    ul a {
+        display: block;
+        padding: 14px 0;
+    }
+
+    .mobile-quote {
+        display: block;
+        border-bottom: none;
+        margin-top: 14px;
+    }
+
+    .mobile-quote a {
+        background: var(--brand-gold);
+        color: var(--brand-white);
+        text-align: center;
+        font-weight: 700;
+        border-radius: 8px;
+        padding: 13px;
     }
 }
